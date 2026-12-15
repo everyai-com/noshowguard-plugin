@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noshowguard": {
+      "type": "http",
+      "url": "https://no-show-guard.magicteams.ai/mcp"
+    }
+  }
+}

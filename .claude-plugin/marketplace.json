@@ -1,0 +1,14 @@
+{
+  "name": "noshowguard",
+  "description": "NoShowGuard: Plan around client no-shows.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "noshowguard",
+      "source": "./",
+      "description": "Plan around client no-shows: estimate no-show cost, recommend deposit policy, plan overbooking, build reminder schedule, compare policy scenarios, draft no-show policy."
+    }
+  ]
+}

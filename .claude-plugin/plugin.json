@@ -1,0 +1,32 @@
+{
+  "name": "noshowguard",
+  "version": "1.0.0",
+  "description": "Plan around client no-shows: estimate no-show cost, recommend deposit policy, plan overbooking, build reminder schedule, compare policy scenarios, draft no-show policy.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://no-show-guard.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/noshowguard-plugin",
+  "license": "MIT",
+  "keywords": [
+    "build",
+    "compare",
+    "cost",
+    "deposit",
+    "draft",
+    "estimate",
+    "no-show",
+    "overbooking",
+    "plan",
+    "policy",
+    "recommend",
+    "reminder",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "NoShowGuard",
+  "documentationUrl": "https://no-show-guard.magicteams.ai/",
+  "supportUrl": "https://no-show-guard.magicteams.ai/support",
+  "privacyPolicyUrl": "https://no-show-guard.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://no-show-guard.magicteams.ai/terms"
+}
