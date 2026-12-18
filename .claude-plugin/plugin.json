@@ -1,6 +1,6 @@
 {
   "name": "noshowguard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan around client no-shows: estimate no-show cost, recommend deposit policy, plan overbooking, build reminder schedule, compare policy scenarios, draft no-show policy.",
   "author": {
     "name": "Magicteams AI"
